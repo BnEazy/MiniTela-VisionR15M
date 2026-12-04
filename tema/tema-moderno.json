@@ -1,0 +1,83 @@
+{
+  "titulo": "Painel moderno",
+  "largura": 240,
+  "altura": 240,
+  "paginas": [
+    {
+      "nome": "WhatsApp",
+      "acento": "#55D3A5",
+      "cards": [[12,71,216,57], [12,138,216,77]],
+      "labels": [[26,79,"Remetente"], [26,146,"Mensagem"]],
+      "campos": [
+        [2006,"relogio",32,16,7,133,23,"26/11 14:27",null,"hora","Legenda"],
+        [1140,"waNome",36,26,97,184,25,"Contato teste",null,"","Texto"],
+        [1141,"waTexto",96,26,164,181,46,"A reunião começa às 14h.",null,"","Texto"]
+      ]
+    },
+    {
+      "nome": "E-mails",
+      "acento": "#78B6FC",
+      "cards": [[12,71,216,57], [12,138,216,77]],
+      "labels": [[26,79,"De"], [26,146,"Assunto"]],
+      "campos": [
+        [2006,"relogio",32,16,7,133,23,"26/11 14:27",null,"hora","Legenda"],
+        [1142,"emailNome",36,26,97,184,25,"Equipe teste",null,"","Texto"],
+        [1143,"emailTexto",96,26,164,181,46,"Agenda de amanhã",null,"","Texto"]
+      ]
+    },
+    {
+      "nome": "Música",
+      "acento": "#FF9B88",
+      "cards": [[12,71,216,125]],
+      "labels": [[26,86,"Faixa em reprodução"]],
+      "campos": [
+        [2006,"relogio",32,16,7,133,23,"26/11 14:27",null,"hora","Legenda"],
+        [1100,"faixa",96,26,107,182,76,"Uma faixa de exemplo",null,"","Texto"]
+      ]
+    },
+    {
+      "nome": "Hora e clima",
+      "acento": "#FFC765",
+      "cards": [[12,70,216,91,"Destaque"], [12,171,103,44], [125,171,103,44]],
+      "labels": [[25,174,"Amanhã"], [138,174,"Depois"]],
+      "campos": [
+        [2006,"relogio",32,16,7,133,23,"26/11 14:27",null,"hora","Legenda"],
+        [2027,"cidade",32,26,78,180,19,"Maracanaú",null,"compacto","ClimaTexto"],
+        [2030,"tempHoje",32,25,97,183,35,"24°/32°",null,"temperatura","ClimaTexto"],
+        [1114,"climaHoje",32,26,135,175,20,"Parcialmente nublado",null,"compacto","ClimaTexto"],
+        [2031,"tempAmanha",32,25,191,83,22,"25°/33°",null,"hora","Texto"],
+        [2032,"tempDepois",32,138,191,83,22,"24°/32°",null,"hora","Texto"]
+      ]
+    },
+    {
+      "nome": "Foto",
+      "acento": "#80D7EC",
+      "cards": [],
+      "labels": [],
+      "campos": [
+        [2006,"relogio",32,16,7,133,23,"26/11 14:27",null,"hora","Legenda"]
+      ]
+    },
+    {
+      "nome": "Notificações",
+      "acento": "#BFABFB",
+      "cards": [[12,71,216,57], [12,138,216,77]],
+      "labels": [[26,79,"Aplicativo"], [26,146,"Aviso"]],
+      "campos": [
+        [2006,"relogio",32,16,7,133,23,"26/11 14:27",null,"hora","Legenda"],
+        [1144,"avisoNome",36,26,97,184,25,"Calendário",null,"","Texto"],
+        [1145,"avisoTexto",96,26,164,181,46,"Compromisso em 15 min.",null,"","Texto"]
+      ]
+    },
+    {
+      "nome": "Visão geral",
+      "acento": "#81C9BA",
+      "cards": [[12,71,216,68,"Destaque"], [12,149,216,66]],
+      "labels": [[26,77,"Relógio","ClimaTexto"], [26,155,"Bateria"]],
+      "campos": [
+        [2006,"relogio",32,26,101,185,27,"26/11 14:27",null,"","ClimaTexto"],
+        [1082,"bateria",32,26,169,178,45,"75%",null,"","Texto"]
+      ]
+    }
+  ]
+}

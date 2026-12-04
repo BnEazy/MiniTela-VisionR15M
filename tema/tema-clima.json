@@ -1,0 +1,31 @@
+{
+  "nome": "Hora e clima",
+  "semana": true,
+  "campos": [
+    [2006,"relogio",32,14,10,212,18,"29/11 15:30",null,"compacto","Legenda","center"],
+    [2027,"cidade",32,14,28,212,28,"Maracanaú",null,"cidade","Texto","center"],
+    [2040,"temperaturaAtual",32,14,55,212,43,"29°C",null,"temperatura","Marca","center"],
+    [1114,"climaHoje",32,14,101,212,19,"Parcialmente nublado",null,"compacto","Texto","center"],
+    [2030,"tempHoje",32,14,123,212,20,"Máx 32°  Mín 24°",null,"compacto","Legenda","center"],
+    [2041,"diaClima1",12,13,153,32,18,"Seg",null,"compacto","Legenda","center"],
+    [2031,"tempAmanha",32,13,196,32,20,"31°",null,"compacto","Texto","center"],
+    [2042,"diaClima2",12,49,153,32,18,"Ter",null,"compacto","Legenda","center"],
+    [2032,"tempDepois",32,49,196,32,20,"32°",null,"compacto","Texto","center"],
+    [2043,"diaClima3",12,85,153,32,18,"Qua",null,"compacto","Legenda","center"],
+    [2033,"tempDia3",32,85,196,32,20,"32°",null,"compacto","Texto","center"],
+    [2044,"diaClima4",12,121,153,32,18,"Qui",null,"compacto","Legenda","center"],
+    [2034,"tempDia4",32,121,196,32,20,"33°",null,"compacto","Texto","center"],
+    [2045,"diaClima5",12,157,153,32,18,"Sex",null,"compacto","Legenda","center"],
+    [2035,"tempDia5",32,157,196,32,20,"31°",null,"compacto","Texto","center"],
+    [2046,"diaClima6",12,193,153,32,18,"Sáb",null,"compacto","Legenda","center"],
+    [2036,"tempDia6",32,193,196,32,20,"32°",null,"compacto","Texto","center"]
+  ],
+  "iconesClima": [
+    [2051,"iconeClima1",18,173,22,22,0],
+    [2052,"iconeClima2",54,173,22,22,1],
+    [2053,"iconeClima3",90,173,22,22,3],
+    [2054,"iconeClima4",126,173,22,22,4],
+    [2055,"iconeClima5",162,173,22,22,2],
+    [2056,"iconeClima6",198,173,22,22,0]
+  ]
+}

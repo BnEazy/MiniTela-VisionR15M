@@ -1,0 +1,15 @@
+{
+  "nome": "Desempenho",
+  "histograma": {
+    "x": 108, "y": 63, "largura": 6, "altura": 42, "passo": 9,
+    "primeiroRegistro": 2120, "amostras": [2,3,2,7,4,5,3,4,8,5,4,3]
+  },
+  "campos": [
+    [2101,"usoCpu",12,22,66,80,39,"32%",null,"temperatura","Marca"],
+    [2106,"frequenciaCpu",16,22,106,80,19,"1,80 GHz",null,"compacto","Legenda"],
+    [2102,"usoGpu",12,65,148,47,24,"15%",null,"cidade","Texto","center"],
+    [2103,"usoVram",12,173,148,48,24,"68%",null,"cidade","Texto","center"],
+    [2104,"usoRam",12,65,185,47,24,"52%",null,"cidade","Texto","center"],
+    [2105,"quadrosPorSegundo",12,173,185,48,24,"--",null,"cidade","Texto","center"]
+  ]
+}

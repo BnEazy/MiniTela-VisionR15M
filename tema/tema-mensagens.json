@@ -1,0 +1,24 @@
+[
+  {
+    "nome": "WhatsApp",
+    "iconeMensagem": "WhatsApp",
+    "cards": [[12,62,216,49], [12,123,216,95]],
+    "labels": [],
+    "campos": [
+      [1140,"waNome",36,24,74,192,30,"Ana Martins",null,"","Texto"],
+      [1141,"waTexto",96,24,135,192,72,"A reunião começa às 14h. Você consegue participar?",null,"compacto","Texto"],
+      [1082,"bateria",32,180,21,41,22,"75%",null,"compacto","Texto"]
+    ]
+  },
+  {
+    "nome": "E-mails",
+    "iconeMensagem": "Email",
+    "cards": [[12,62,216,49], [12,123,216,95]],
+    "labels": [],
+    "campos": [
+      [1142,"emailNome",36,24,74,192,30,"Equipe do projeto",null,"","Texto"],
+      [1143,"emailTexto",96,24,135,192,72,"Enviei a revisão para você conferir quando puder.",null,"compacto","Texto"],
+      [1082,"bateria",32,180,21,41,22,"75%",null,"compacto","Texto"]
+    ]
+  }
+]

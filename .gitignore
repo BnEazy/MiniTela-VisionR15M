@@ -1,0 +1,14 @@
+/build/
+/dist/
+/backups/
+/referencias/
+/exe minitela ofc/
+*.acf
+*.msix
+*.exe
+*.log
+/tema/saida/*
+!/tema/saida/AdaptativoNotas/
+/tema/saida/AdaptativoNotas/*
+!/tema/saida/AdaptativoNotas/Painel-projeto.zip
+!/tema/saida/AdaptativoNotas/Previa-*.png

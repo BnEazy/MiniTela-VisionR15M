@@ -29,7 +29,7 @@ A validação em hardware foi feita em um notebook Positivo/VAIO com Ryzen 7 570
 
 ## Como instalar
 
-Os arquivos da **beta 2.0.17** estão na [pasta de distribuição da beta](dist/beta-2.0.17). Em um lançamento no GitHub, procure o instalador `.exe`, o tema `AdaptativoNotas.mitl` e o arquivo `SHA256.txt` na aba **Releases**.
+Baixe o instalador `.exe`, o arquivo `AdaptativoNotas.mitl` e o `SHA256.txt` na [página da beta 2.0.17](https://github.com/BnEazy/MiniTela-VisionR15M/releases/tag/v2.0.17-beta).
 
 1. Execute o instalador e confirme a solicitação de administrador. A beta ainda está sem assinatura pública, então o Windows pode avisar ou bloquear conforme a política do computador.
 2. Abra **MiniTela-R15M Mensagens** no menu Iniciar e feche o **Positivo Minitela**.

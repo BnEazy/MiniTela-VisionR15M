@@ -1,0 +1,340 @@
+{
+  "titulo": "Painel",
+  "largura": 240,
+  "altura": 240,
+  "paginas": [
+    {
+      "nome": "WhatsApp",
+      "acento": "#55D3A5",
+      "cards": [
+        [
+          14,
+          67,
+          212,
+          140
+        ]
+      ],
+      "labels": [
+        [
+          24,
+          77,
+          "REMETENTE"
+        ],
+        [
+          24,
+          122,
+          "MENSAGEM"
+        ]
+      ],
+      "campos": [
+        [
+          1140,
+          "waNome",
+          36,
+          24,
+          95,
+          188,
+          25,
+          "Contato teste"
+        ],
+        [
+          1141,
+          "waTexto",
+          96,
+          24,
+          143,
+          188,
+          57,
+          "A reunião começa às 14h."
+        ]
+      ]
+    },
+    {
+      "nome": "E-mails",
+      "acento": "#78B6FC",
+      "cards": [
+        [
+          14,
+          67,
+          212,
+          140
+        ]
+      ],
+      "labels": [
+        [
+          24,
+          77,
+          "DE"
+        ],
+        [
+          24,
+          122,
+          "ASSUNTO"
+        ]
+      ],
+      "campos": [
+        [
+          1142,
+          "emailNome",
+          36,
+          24,
+          95,
+          188,
+          25,
+          "Equipe teste"
+        ],
+        [
+          1143,
+          "emailTexto",
+          96,
+          24,
+          143,
+          188,
+          57,
+          "Agenda de amanhã"
+        ]
+      ]
+    },
+    {
+      "nome": "Música",
+      "acento": "#FF9B88",
+      "cards": [
+        [
+          14,
+          74,
+          212,
+          109
+        ]
+      ],
+      "labels": [
+        [
+          24,
+          86,
+          "FAIXA EM REPRODUÇÃO"
+        ],
+        [
+          22,
+          192,
+          "Controle pelo aplicativo",
+          "claro"
+        ]
+      ],
+      "campos": [
+        [
+          1100,
+          "faixa",
+          96,
+          24,
+          109,
+          188,
+          56,
+          "Uma faixa de exemplo"
+        ]
+      ]
+    },
+    {
+      "nome": "Hora e clima",
+      "acento": "#FFC765",
+      "cards": [
+        [
+          14,
+          59,
+          212,
+          34
+        ],
+        [
+          14,
+          99,
+          212,
+          56
+        ],
+        [
+          14,
+          162,
+          102,
+          54
+        ],
+        [
+          124,
+          162,
+          102,
+          54
+        ]
+      ],
+      "labels": [
+        [
+          23,
+          167,
+          "AMANHÃ"
+        ],
+        [
+          133,
+          167,
+          "DEPOIS"
+        ]
+      ],
+      "campos": [
+        [
+          2006,
+          "relogio",
+          32,
+          24,
+          64,
+          184,
+          24,
+          "25/11 16:42"
+        ],
+        [
+          2027,
+          "cidade",
+          32,
+          23,
+          104,
+          106,
+          24,
+          "São Paulo"
+        ],
+        [
+          2030,
+          "tempHoje",
+          32,
+          132,
+          104,
+          87,
+          24,
+          "19°/26°"
+        ],
+        [
+          1114,
+          "climaHoje",
+          32,
+          23,
+          128,
+          190,
+          22,
+          "Nublado"
+        ],
+        [
+          2031,
+          "tempAmanha",
+          32,
+          23,
+          186,
+          89,
+          24,
+          "18°/24°"
+        ],
+        [
+          2032,
+          "tempDepois",
+          32,
+          133,
+          186,
+          89,
+          24,
+          "20°/27°"
+        ]
+      ]
+    },
+    {
+      "nome": "Foto",
+      "acento": "#80D7EC",
+      "cards": [],
+      "labels": [],
+      "campos": []
+    },
+    {
+      "nome": "Notificações",
+      "acento": "#BFABFB",
+      "cards": [
+        [
+          14,
+          67,
+          212,
+          140
+        ]
+      ],
+      "labels": [
+        [
+          24,
+          77,
+          "APLICATIVO"
+        ],
+        [
+          24,
+          122,
+          "AVISO"
+        ]
+      ],
+      "campos": [
+        [
+          1144,
+          "avisoNome",
+          36,
+          24,
+          95,
+          188,
+          25,
+          "Calendário"
+        ],
+        [
+          1145,
+          "avisoTexto",
+          96,
+          24,
+          143,
+          188,
+          57,
+          "Compromisso em 15 min."
+        ]
+      ]
+    },
+    {
+      "nome": "Visão geral",
+      "acento": "#81C9BA",
+      "cards": [
+        [
+          14,
+          66,
+          212,
+          48
+        ],
+        [
+          14,
+          123,
+          212,
+          76
+        ]
+      ],
+      "labels": [
+        [
+          24,
+          127,
+          "BATERIA"
+        ]
+      ],
+      "campos": [
+        [
+          2006,
+          "relogio",
+          32,
+          24,
+          76,
+          188,
+          26,
+          "25/11 16:42"
+        ],
+        [
+          1082,
+          "bateria",
+          32,
+          24,
+          143,
+          188,
+          48,
+          "75%"
+        ]
+      ]
+    }
+  ]
+}

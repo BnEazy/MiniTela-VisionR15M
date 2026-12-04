@@ -1,0 +1,12 @@
+{
+  "nome": "Música",
+  "cd": { "quadros": 32, "intervalo": 80 },
+  "cards": [],
+  "labels": [],
+  "progresso": { "registro": 1104, "nome": "progressoFaixa", "x": 24, "y": 209, "largura": 192, "altura": 8, "etapas": 20, "exemplo": 12 },
+  "campos": [
+    [1082,"bateria",32,180,21,41,22,"30%",null,"compacto","Texto"],
+    [1100,"faixa",96,12,158,216,23,"Etiqueta (734 Acústico)",null,"compacto","Texto","center"],
+    [1103,"artistaFaixa",48,12,181,216,20,"Kako",null,"compacto","Legenda","center"]
+  ]
+}

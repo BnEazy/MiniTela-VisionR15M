@@ -1,0 +1,47 @@
+MINITELA-R15M V2 — BETA PARA WINDOWS 11 x64
+
+Projeto independente de distribuição gratuita.
+
+REQUISITOS
+- Windows 11 x64 e uma conta administradora do próprio usuário.
+- Minitela USB compatível (0324:0324, CDC).
+- Para a primeira aplicação do tema, a minitela deve ter a revisão conhecida
+  da textura original Texture6. Abra o Positivo Minitela uma vez para preparar
+  seus arquivos locais e depois feche-o. O MiniTela-R15M usa o compilador e as
+  fontes que essa instalação já contém.
+- O nome comercial do notebook, sozinho, não garante a compatibilidade.
+
+INSTALAÇÃO E PRIMEIRO TEMA
+1. Confira o SHA-256 do EXE com o publicado na página deste lançamento. Para
+   atualizar o app, aguarde qualquer envio e feche o MiniTela-R15M na bandeja.
+2. Execute o instalador e confirme. A beta ainda não tem assinatura pública.
+   O Windows pode avisar ou impedir a instalação conforme a política do
+   computador. Mantenha as proteções do Windows.
+3. Abra MiniTela-R15M Mensagens no menu Iniciar. Clique em Instalar ou
+   atualizar tema… e escolha o arquivo AdaptativoNotas.mitl.
+4. Veja as páginas do tema na prévia. Clique em Enviar para minitela e confirme.
+   O tema inclui o papel de parede mostrado na prévia. Na primeira aplicação,
+   uma cópia da textura original é guardada em Documentos > MiniTela-R15M.
+   A minitela precisa confirmar o tema depois do envio.
+5. Para ativar as atualizações em tempo real, clique em Conectar minitela.
+   Em Ajustes, Permitir acesso a mensagens pede consentimento do Windows.
+   Para iniciar na bandeja, ative MiniTela-R15M em Configurações >
+   Aplicativos > Inicialização. Quem já usa o atalho antigo pode manter uma
+   só das opções de início.
+
+O ARQUIVO .MITL
+O .mitl identifica o tema e a revisão que podem ser preparados pelo app.
+A prévia e o tema enviado são montados usando os mesmos recursos do projeto.
+O app preserva o firmware do módulo, o bootloader e os drivers. O botão
+Enviar para minitela atualiza exclusivamente a área de texturas.
+A beta não inclui o compilador da Positivo nem dados do desenvolvedor.
+
+DESINSTALAÇÃO
+Feche o app pelo ícone da bandeja. Em Configurações > Aplicativos >
+Aplicativos instalados, escolha MiniTela-R15M Mensagens e Desinstalar.
+A desinstalação mantém o tema na minitela.
+
+Esta beta foi validada offline. Antes de publicar amplamente, faça um ensaio
+da primeira aplicação em outro notebook compatível e use uma assinatura de
+código confiável para o pacote e o instalador.
+https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options

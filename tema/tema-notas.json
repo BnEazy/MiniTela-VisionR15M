@@ -1,0 +1,7 @@
+{
+  "nome": "Notas",
+  "notas": true,
+  "campos": [
+    [1145,"avisoTexto",96,25,68,190,138,"Comprar café\nSeparar cabos\nLigar para Ana\nRevisar projeto\nEnviar orçamento",null,"compacto","Texto"]
+  ]
+}
