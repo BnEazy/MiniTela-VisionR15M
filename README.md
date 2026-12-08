@@ -4,6 +4,13 @@
 
 Aplicativo independente e gratuito para **Windows 11 x64** que personaliza a minitela de notebooks compatíveis. O projeto nasceu a partir do Positivo Vision R15M. O tema **AdaptativoNotas** acompanha o modo claro ou escuro do Windows, e o painel do aplicativo mostra a página e os dados confirmados pela minitela.
 
+## Histórico de versões
+
+- **[2.0.18 beta](https://github.com/BnEazy/MiniTela-VisionR15M/releases/tag/v2.0.18-beta)** · Adiciona ajuste do brilho de 0 a 100% com leitura e confirmação na minitela.
+- **[2.0.17 beta](https://github.com/BnEazy/MiniTela-VisionR15M/releases/tag/v2.0.17-beta)** · Primeira versão pública, com instalador para Windows 11 e o tema AdaptativoNotas.
+
+[Ver o histórico completo](CHANGELOG.md)
+
 ## O que aparece na minitela
 
 | Página | Conteúdo |
