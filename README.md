@@ -29,7 +29,7 @@ A validação em hardware foi feita em um notebook Positivo/VAIO com Ryzen 7 570
 
 ## Como instalar
 
-Baixe o instalador `.exe`, o arquivo `AdaptativoNotas.mitl` e o `SHA256.txt` na [página da beta 2.0.17](https://github.com/BnEazy/MiniTela-VisionR15M/releases/tag/v2.0.17-beta).
+Baixe o instalador `.exe`, o arquivo `AdaptativoNotas.mitl` e o `SHA256.txt` na [página da beta 2.0.18](https://github.com/BnEazy/MiniTela-VisionR15M/releases/tag/v2.0.18-beta).
 
 1. Execute o instalador e confirme a solicitação de administrador. A beta ainda está sem assinatura pública, então o Windows pode avisar ou bloquear conforme a política do computador.
 2. Abra **MiniTela-R15M Mensagens** no menu Iniciar e feche o **Positivo Minitela**.
@@ -42,6 +42,7 @@ O arquivo `.mitl` identifica o tema preparado pelo aplicativo. O `SHA256.txt` se
 ## Opções do aplicativo
 
 - **Permitir acesso a mensagens** pede autorização do Windows para usar as notificações de WhatsApp e e-mail já entregues ao computador.
+- **Brilho…** lê o nível atual da minitela e aplica um valor de 0 a 100% com confirmação.
 - **Cidade do clima** permite escolher a cidade. A previsão usa a Open-Meteo.
 - **Página Foto…** mostra o recorte de 240 × 240 e permite enviar a foto após confirmação.
 - **Bloco de notas…** permite editar a nota e mostrá-la na página 6.

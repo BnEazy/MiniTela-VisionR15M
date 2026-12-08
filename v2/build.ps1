@@ -13,7 +13,7 @@ New-Item -ItemType Directory -Force -Path $saida,$temporarios | Out-Null
 $nomeApp = if ($Mensagens) { 'MiniTela-R15M-V2-Mensagens.exe' } else { 'MiniTela-R15M-V2-Bandeja.exe' }
 $app = Join-Path $saida $nomeApp
 $teste = Join-Path $temporarios 'PreviaV2Tests.exe'
-$codigo = 'ContratoCena.cs','DesenhoPainel.cs','TemaWindows.cs','TemaFisico.cs','Previa.cs','PreviaTeclado.cs','PreviaBandeja.cs','PreviaMensagens.cs','PreviaMusica.cs','PreviaClima.cs','PreviaDesempenho.cs','PreviaNotas.cs','PreviaFoto.cs','TemaFoto.cs','EnviarTemaFoto.cs','PainelAoVivo.cs','JanelaTema.cs','RestauracaoTexture6.cs' | ForEach-Object { Join-Path $PSScriptRoot $_ }
+$codigo = 'ContratoCena.cs','DesenhoPainel.cs','TemaWindows.cs','TemaFisico.cs','Previa.cs','PreviaTeclado.cs','PreviaBandeja.cs','PreviaMensagens.cs','PreviaMusica.cs','PreviaClima.cs','PreviaDesempenho.cs','PreviaNotas.cs','PreviaFoto.cs','TemaFoto.cs','EnviarTemaFoto.cs','PainelAoVivo.cs','JanelaTema.cs','RestauracaoTexture6.cs','JanelaBrilho.cs' | ForEach-Object { Join-Path $PSScriptRoot $_ }
 $codigo += 'Ahmi.cs','WindowsSerial.cs','PanelContent.cs','WindowsPageKey.cs','WindowsContent.cs','Clima.cs','DesempenhoWindows.cs','FotoPainel.cs' | ForEach-Object { Join-Path (Join-Path $raiz 'src') $_ }
 $arquivoTeste = Join-Path $PSScriptRoot 'PreviaTests.cs'
 $opcoes = '/nologo','/optimize+','/platform:x64','/codepage:65001','/langversion:5','/warnaserror+',

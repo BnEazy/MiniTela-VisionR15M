@@ -166,7 +166,22 @@ namespace MiniTelaR15M.V2
             conexao.Controls.Add(estadoTecla, 0, 2);
             EstilizarBotao(paginaFisica, true);
             EstilizarBotao(botaoFisico);
-            conexao.Controls.Add(paginaFisica, 0, 3);
+            var navegacao = new TableLayoutPanel { Dock = DockStyle.Fill, Margin = Padding.Empty,
+                ColumnCount = 2, RowCount = 1 };
+            navegacao.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 62));
+            navegacao.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 38));
+            paginaFisica.Margin = new Padding(0, 2, 6, 3);
+            var brilho = new Button { Name = "botaoBrilho", Text = "Brilho…", AccessibleName = "Brilho da minitela" };
+            EstilizarBotao(brilho);
+            brilho.Click += delegate
+            {
+                if (aplicandoFoto) return;
+                using (var janela = new JanelaBrilho(BrilhoFisico.Executar) { Font = Font })
+                    janela.ShowDialog(this);
+            };
+            navegacao.Controls.Add(paginaFisica, 0, 0);
+            navegacao.Controls.Add(brilho, 1, 0);
+            conexao.Controls.Add(navegacao, 0, 3);
             conexao.Controls.Add(botaoFisico, 0, 4);
             painel.Controls.Add(conexao, 0, 0);
 

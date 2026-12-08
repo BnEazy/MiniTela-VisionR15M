@@ -29,6 +29,10 @@ INSTALAÇÃO E PRIMEIRO TEMA
    Aplicativos > Inicialização. Quem já usa o atalho antigo pode manter uma
    só das opções de início.
 
+BRILHO DA MINITELA
+No painel, abra Brilho… para consultar o nível. Selecione de 0 a 100% e
+clique em Aplicar brilho. O app confirma o valor pela nova leitura.
+
 O ARQUIVO .MITL
 O .mitl identifica o tema e a revisão que podem ser preparados pelo app.
 A prévia e o tema enviado são montados usando os mesmos recursos do projeto.

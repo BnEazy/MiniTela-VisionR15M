@@ -8,7 +8,7 @@
          IgnorableNamespaces="uap uap3 uap7 rescap desktop">
   <Identity Name="MiniTelaR15M.Mensagens"
             Publisher="CN=MiniTela-R15M, OID.2.25.311729368913984317654407730594956997722=1"
-            Version="2.0.17.0" ProcessorArchitecture="x64" />
+            Version="2.0.18.0" ProcessorArchitecture="x64" />
   <Properties>
     <DisplayName>MiniTela-R15M Mensagens</DisplayName>
     <PublisherDisplayName>MiniTela-R15M</PublisherDisplayName>

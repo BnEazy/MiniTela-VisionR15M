@@ -5,6 +5,7 @@ A edição **Mensagens** reúne o painel WinForms, a integração com o Windows 
 ## Uso
 
 - **Conectar minitela** inicia a sincronização. A escolha fica no perfil do Windows. O atalho da bandeja abre o painel.
+- **Brilho…** lê o nível da minitela, permite escolher de 0 a 100% e só confirma o ajuste após ler o valor de volta.
 - **Próxima página** e o botão físico reconhecido percorrem as sete páginas mantendo a paleta do Windows. O aplicativo tenta restaurar a última página confirmada ao reconectar.
 - **Instalar ou atualizar tema…** valida o arquivo .mitl e mostra a prévia antes de pedir confirmação de envio.
 - **Página Foto…** usa um recorte central de 240 × 240 e pede confirmação da alteração de textura.

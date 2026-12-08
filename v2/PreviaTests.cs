@@ -94,6 +94,7 @@ namespace MiniTelaR15M.V2
                 ValidarRelogio();
                 ValidarTemaWindows();
                 ValidarTemaFisico();
+                ValidarBrilho();
                 ValidarMensagens();
                 ValidarProgressoFaixa();
                 ValidarClimaSemanal();
@@ -107,7 +108,7 @@ namespace MiniTelaR15M.V2
                 ValidarDesenho();
                 ValidarPreviaConfirmada();
                 ValidarJanela(args);
-                Console.WriteLine("OK: relógio, temas do Windows, páginas físicas simuladas, proteção do Adaptativo, reconexão e desenho.");
+                Console.WriteLine("OK: relógio, temas do Windows, páginas físicas simuladas, brilho, proteção do Adaptativo, reconexão e desenho.");
                 Console.WriteLine("Tema de aplicativos lido no Windows: " + TemaWindows.Ler());
                 return 0;
             }
@@ -843,6 +844,7 @@ namespace MiniTelaR15M.V2
                 var fisico = (Button)janela.Controls.Find("botaoFisico", true)[0];
                 var statusFisico = (Label)janela.Controls.Find("estadoFisico", true)[0];
                 var proxima = (Button)janela.Controls.Find("paginaFisica", true)[0];
+                Verificar(janela.Controls.Find("botaoBrilho", true).Length == 1, "O painel oferece o ajuste de brilho");
                 Control tela = janela.Controls.Find("tela", true)[0];
                 foreach (string removido in new[] { "tema", "titulo", "paginas", "novaPagina", "conexao", "valor", "posicao" })
                     Verificar(janela.Controls.Find(removido, true).Length == 0, "Editor de teste removido: " + removido);
@@ -871,6 +873,55 @@ namespace MiniTelaR15M.V2
                 fisico.PerformClick();
                 Verificar(statusFisico.Text == "Minitela desconectada" && !proxima.Enabled
                     && tela.AccessibleDescription == "Aguardando conexão", "Desconexão atualiza controles e prévia");
+            }
+        }
+
+        private static void ValidarBrilho()
+        {
+            var leitura75 = Quadro(0xD0, new byte[] { 0, 0, 7, 0, 0, 0, 75 });
+            var leitura0 = Quadro(0xD0, new byte[] { 0, 0, 7, 0, 0, 0, 0 });
+            var leitura100 = Quadro(0xD0, new byte[] { 0, 0, 7, 0, 0, 0, 100 });
+            var ack = Quadro(0xD0, new byte[] { 0x20, 0, 0, 0, 7, 0 });
+            using (var serial = new PortaSimulada(leitura75, ack, leitura0, ack, leitura100))
+            {
+                var cliente = new AhmiClient(serial);
+                Verificar(BrilhoFisico.Executar(cliente, null) == 75, "Brilho inicial vem da minitela");
+                Verificar(BrilhoFisico.Executar(cliente, 0) == 0, "Brilho zero é confirmado");
+                Verificar(BrilhoFisico.Executar(cliente, 100) == 100, "Brilho máximo é confirmado");
+                Verificar(serial.Enviados.Count == 5
+                    && serial.Enviados[0].SequenceEqual(Ahmi.Request(Register.Brightness, null))
+                    && serial.Enviados[1].SequenceEqual(Ahmi.Request(Register.Brightness, 0))
+                    && serial.Enviados[2].SequenceEqual(Ahmi.Request(Register.Brightness, null))
+                    && serial.Enviados[3].SequenceEqual(Ahmi.Request(Register.Brightness, 100))
+                    && serial.Enviados[4].SequenceEqual(Ahmi.Request(Register.Brightness, null)),
+                    "O ajuste opera somente no registrador de brilho");
+            }
+
+            using (var serial = new PortaSimulada(ack, leitura75))
+            {
+                bool recusou = false;
+                try { BrilhoFisico.Executar(new AhmiClient(serial), 85); }
+                catch (IOException) { recusou = true; }
+                Verificar(recusou, "Valor divergente não é anunciado como confirmado");
+            }
+
+            int ajustes = 0;
+            using (var janela = new JanelaBrilho(pedido =>
+            {
+                if (pedido.HasValue) Interlocked.Increment(ref ajustes);
+                return pedido ?? 75;
+            }) { ShowInTaskbar = false, Opacity = 0 })
+            {
+                janela.Show();
+                var nivel = (TrackBar)janela.Controls.Find("nivelBrilho", true)[0];
+                var aplicar = (Button)janela.Controls.Find("aplicarBrilho", true)[0];
+                var rotulo = (Label)janela.Controls.Find("estadoBrilho", true)[0];
+                AguardarInterface(() => nivel.Enabled && nivel.Value == 75, "O controle abre no nível lido");
+                nivel.Value = 40;
+                Verificar(aplicar.Enabled && ajustes == 0, "Mover o controle ainda não escreve na minitela");
+                aplicar.PerformClick();
+                AguardarInterface(() => rotulo.Text.EndsWith("40%") && ajustes == 1 && !aplicar.Enabled,
+                    "Aplicar atualiza a confirmação do nível");
             }
         }
 
